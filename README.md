@@ -23,4 +23,4 @@ git branch -M main
 git remote add origin https://github.com/ashishkudale/complete-fitness-club.git
 git push -u origin main
 ```
-Then on GitHub: Settings → Pages → Deploy from branch → `main` / root. The demo link is `https://ashishkudale.github.io/complete-fitness-club/`.
+Then on GitHub: Settings → Pages → Deploy from branch → `main` / root. The demo link is `https://ashishkudale.com/complete-fitness-club/`.
